@@ -1,5 +1,5 @@
 # Enterprise ADK Multi-Agent Orchestrator
-[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/ADK_Production?style=flat-square)](https://github.com/karitselmuthu/ADK_Production/languages)
+**Languages:** [![Python 95.8%](https://img.shields.io/badge/Python-95.8%25-3776AB?style=flat-square)](https://github.com/karitselmuthu/ADK_Production/languages) [![HCL 2.3%](https://img.shields.io/badge/HCL-2.3%25-623CE4?style=flat-square)](https://github.com/karitselmuthu/ADK_Production/languages) [![Shell 1.8%](https://img.shields.io/badge/Shell-1.8%25-4EAA25?style=flat-square)](https://github.com/karitselmuthu/ADK_Production/languages)
 
 This repository contains a production-grade multi-agent system built using the **Google Agent Development Kit (ADK)** and powered by Gemini. It demonstrates a complex hierarchical orchestration pattern featuring structured routing, custom tools, state management, safety guardrails, automated unit/integration testing, and evaluations.
 
